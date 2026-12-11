@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the paper it accompanies."
+title: "Two-box model of the Cenozoic carbon, alkalinity, calcium and magnesium cycles"
+abstract: "MATLAB model of Higgins & Schrag (2015) together with a validated Python translation and scripts that reproduce the published figures."
+type: software
+authors:
+  - family-names: Higgins
+    given-names: John A.
+    email: jahiggin@princeton.edu
+    affiliation: "Department of Geosciences, Princeton University"
+    orcid: "https://orcid.org/0000-0002-4893-4561"
+license: MIT
+repository-code: "https://github.com/higginsjaPU/higgins-schrag-2015-mg-seawater"
+keywords:
+  - seawater chemistry
+  - magnesium isotopes
+  - Cenozoic climate
+  - global carbon cycle
+  - box model
+references:
+  - type: article
+    title: "The Mg isotopic composition of Cenozoic seawater - evidence for a link between Mg-clays, seawater Mg/Ca, and climate"
+    authors:
+      - family-names: Higgins
+        given-names: John A.
+      - family-names: Schrag
+        given-names: Daniel P.
+    journal: "Earth and Planetary Science Letters"
+    volume: "416"
+    year: 2015
+    doi: "10.1016/j.epsl.2015.01.003"

@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+*.asv
+*.mat.bak
+slprj/
+.venv/
+venv/
+
+# per-scenario output written by hs2015_boxmodel.py
+hs2015_*.csv
